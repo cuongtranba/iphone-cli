@@ -263,7 +263,9 @@ jobs:
 
   crate:
     needs: [plan, macos]
-    if: needs.plan.outputs.crate == 'true'
+    # The crate on crates.io belongs to HyunSeob/iphone-cli; a fork publishes
+    # only its GitHub release.
+    if: needs.plan.outputs.crate == 'true' && github.repository == 'HyunSeob/iphone-cli'
     runs-on: macos-latest
     environment: crates-io
     permissions:
