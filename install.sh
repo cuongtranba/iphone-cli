@@ -2,13 +2,13 @@
 # Installs iph on a Mac from the latest GitHub release, with only the tools macOS
 # ships (curl, tar, shasum). No Rust needed.
 #
-#   curl -fsSL https://raw.githubusercontent.com/HyunSeob/iphone-cli/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/cuongtranba/iphone-cli/main/install.sh | sh
 #
 # IPH_VERSION=v0.1.0 picks a release instead of the latest one.
 # IPH_INSTALL_DIR picks the folder instead of ~/.local/bin.
 set -eu
 
-repo="HyunSeob/iphone-cli"
+repo="cuongtranba/iphone-cli"
 asset="iph-macos-universal.tar.gz"
 dir="${IPH_INSTALL_DIR:-$HOME/.local/bin}"
 

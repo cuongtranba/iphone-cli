@@ -65,14 +65,16 @@ $ iph tap "General"
 
 ## Install
 
+> This fork ([cuongtranba/iphone-cli](https://github.com/cuongtranba/iphone-cli)) carries fixes that are not released upstream yet, such as reads that time out on heavy screens ([HyunSeob/iphone-cli](https://github.com/HyunSeob/iphone-cli) is the original). Its releases are named `vX.Y.Z-fork.N`; `cargo install iphone-cli` installs upstream's crate, without them.
+
 Neither Rust nor Xcode is needed. On a Mac it is one line in Terminal (it uses only tools macOS ships: `curl`, `tar`, `shasum`).
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/HyunSeob/iphone-cli/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/cuongtranba/iphone-cli/main/install.sh | sh
 iph setup                     # walks through what the phone needs
 ```
 
-It downloads the universal binary (Apple silicon and Intel) from the latest [release](https://github.com/HyunSeob/iphone-cli/releases), checks its checksum and puts it at `~/.local/bin/iph`. `IPH_INSTALL_DIR` picks another folder and `IPH_VERSION=v0.1.0` a specific version. On Windows, download `iph-windows-x86_64.zip` from the releases and put `iph.exe` in a folder on your PATH.
+It downloads the universal binary (Apple silicon and Intel) from the latest [release](https://github.com/cuongtranba/iphone-cli/releases), checks its checksum and puts it at `~/.local/bin/iph`. `IPH_INSTALL_DIR` picks another folder and `IPH_VERSION=v0.1.0` a specific version. On Windows, download `iph-windows-x86_64.zip` from the releases and put `iph.exe` in a folder on your PATH.
 
 - **Mac:** plug the phone in and tap Trust on it; that pairs it.
 - **Windows:** Apple's device service must be installed: the **Apple Devices** app from the Microsoft Store, or just the service with `winget install Apple.AppleMobileDeviceSupport`. Then plug the phone in and tap Trust.
